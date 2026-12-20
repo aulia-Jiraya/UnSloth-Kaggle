@@ -79,7 +79,7 @@ CONFIG = {
 ## 📁 Struktur Repository
 
 ```
-├── main.py              # Script launcher (paste ke Kaggle Notebook)
+├── Launcher.py              # Script launcher (paste ke Kaggle Notebook)
 ├── README.md            # File ini
 └── LICENSE              # Lisensi proyek
 ```

@@ -1,7 +1,3 @@
-# UnSloth-Kaggle
-alat untuk menggunakan kaggle sehingga bisa di akses lewat "Coding-agent harness" lewat Unsloth.
-
-------------
 # 🎮 Unsloth Studio Control Panel
 
 > Launcher satu-cell untuk menjalankan [Unsloth Studio](https://unsloth.ai) di **Kaggle Jupyter** dengan akses publik via Cloudflare Quick Tunnel.

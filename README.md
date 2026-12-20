@@ -127,17 +127,3 @@ Distributed under the [MIT License](LICENSE).
 - [Kaggle](https://www.kaggle.com) — Platform compute
 ```
 
----
-
-## Tips Tambahan untuk Repository
-
-| Item | Saran |
-|------|-------|
-| **Nama file script** | Ganti jadi `main.py` atau `launcher.py` agar jelas di GitHub |
-| **`.gitignore`** | Tambahkan baris `/tmp/`, `*.log`, `__pycache__/` |
-| **License** | Tambahkan file `LICENSE` (MIT paling umum untuk project seperti ini) |
-| **Topic tags** | Di GitHub repo settings, tambahkan: `unsloth`, `kaggle`, `llm`, `fine-tuning`, `cloudflare-tunnel`, `jupyter` |
-| **GitHub Pages** (opsional) | Jika ingin README tampil sebagai landing page, aktifkan GitHub Pages |
-
-Selamat deploy! 🚀
-

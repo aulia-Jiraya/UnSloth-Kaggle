@@ -1,0 +1,9 @@
+# File log
+*.log
+
+# Cache Python
+__pycache__/
+*.pyc
+
+# File sementara (jika ada yang ter-save di folder project)
+/tmp/   
